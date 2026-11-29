@@ -33,7 +33,7 @@ I.Settings.registerGroup {
             key = 'allow_negative_effects',
             renderer = 'checkbox',
             name = 'Allow Negative Effects on Self Enchantments',
-            description = "When enabled, 'Harmful' effects will negatively contribute to enchantments, allowing even more powerful enchants with drawbacks! Only works on On-Self effects and contributes negatively half as much, ie -'Effect Cost'/2. Can also decrease the value of the item.",
+            description = "When enabled, 'Harmful' effects will negatively contribute to enchantments, allowing even more powerful enchants with drawbacks! Only works on On-Self effects and contributes negatively half as much, ie -'Effect Cost'/2. Can also decrease the value of the item. The harmful effects ignore their position in the list, ie ignore compounding effect index, and instead are automatically sorted to the bottom.",
             default = false,
 			argument = {
                 disabled = false,

@@ -15,3 +15,4 @@ This Readme is just for development specific notes.
 - Integrate Arrean's logger code 
 
 ## Known Issues
+- Does not change magnitude unit, ie "%" or "pts". If this is functionality is ever added to Lua, I will fix this
