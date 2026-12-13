@@ -1,0 +1,3 @@
+[submodule "magic_shared_OpenMW"]
+	path = scripts/magic_shared_OpenMW
+	url = git@github.com:tachyonHiggs/magic_shared_OpenMW.git
